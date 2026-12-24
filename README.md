@@ -10,6 +10,14 @@
 
 A two-page academic CV for researchers and postdoctoral scientists in the life and physical sciences. Years run down a left column, with research interests, appointments, a grants and funding table with amounts and years, publications with your own name in bold, fellowships, teaching and supervision, and service. Set in one book serif with indigo-teal headings over thin rules, single column, no photo, and it prints well in black and white.
 
+## Who this is for
+
+A two-page academic CV for researchers and postdoctoral scientists in the life and physical sciences.
+
+## Keywords
+
+Folio resume template, Folio resume, A4 resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
