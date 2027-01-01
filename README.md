@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/folio-resume-template?ref=github)
 
-![Folio Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a28b48-4306-712a-8b14-c7685466b8eb/1797657223076.webp)
+![Folio Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a28b48-4306-712a-8b14-c7685466b8eb/1798799673102.webp)
 
 [Download the sample PDF](folio-resume-template.pdf)
 
